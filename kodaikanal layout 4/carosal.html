@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .carousel {
+  width: 100%;
+  overflow: hidden;
+}
+
+.track {
+  display: flex;
+  width: calc(200px * 8);
+  animation: scroll 20s linear infinite;
+}
+
+.track img {
+  width: 200px;
+  height: 120px;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+    </style>
+</head>
+<body>
+    <div class="carousel">
+  <div class="col">
+      <div class="client">
+      <div class="and">
+      <img src="images/girl.png" style="border-radius: 50%;">
+      <h3>Andreya</h3>
+      <p>⭐⭐⭐⭐⭐</p>
+      </div>
+      <div class="part">
+      <p>Trusted Partner</p>
+      <p>(10/10) Riviews</p>
+      <p>Honest pricing and smooth coordination from enquiryto checkpost</p>
+      </div>
+    </div>
+    </div>
+    <img src="img2.jpg" />
+    <img src="img3.jpg" />
+    <img src="img4.jpg" />
+
+    <!-- duplicate images for seamless loop -->
+    <img src="img1.jpg" />
+    <img src="img2.jpg" />
+    <img src="img3.jpg" />
+    <img src="img4.jpg" />
+  </div>
+</div>
+
+</body>
+</html>

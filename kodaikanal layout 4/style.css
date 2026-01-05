@@ -1,0 +1,540 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+.navv a{
+    color: rgb(11, 5, 5);
+    font-size: 20px;
+    font-weight: bold;
+    display: inline;
+   
+}
+.navv a:hover{
+    background-color: rgb(128, 237, 128);
+    color: black;
+    border-radius: 10px;
+}
+.register{
+  background-color:rgb(34, 159, 14);
+  width: 120%;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+float: right;
+  
+}
+.arc{
+   padding: 0 30rem;
+}
+.search{
+    background-color:rgb(34, 159, 14);
+    width: 55%;
+    height: 45px; 
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    border: none;
+    font-size: 20px;
+   padding-right: 0 2rem;
+   
+}
+.card-imge1{
+    height: 400px;
+}
+.explore{
+    font-weight: bolder;
+    padding: 0 20px;
+    color: white;
+}
+.find{
+    padding: 0 20px;
+    color: white;
+}
+.plan{
+   background-color:rgb(34, 159, 14);
+   width: 10%;
+   height: 40px;
+   padding-right: 10px;
+   border-radius: 10px;
+   color: white;
+   border: none;
+}
+.choose{
+    color:rgb(34, 159, 14);
+    font-weight: bold;
+    text-align: center;
+}
+.coll{
+    background-color: green;
+    border-radius: 10px;
+    color: white;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+}
+.colls{
+    height: 290px;
+    background-color: green;
+    color: white;
+    padding: 10 0px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+}
+.about{
+    font-weight: bold;
+    padding: 1.5rem 0;
+}
+.walks{
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    color: rgb(21, 16, 16);
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    height: 300px;
+    padding: 20px;
+}
+.stand{
+   font-weight: bold;
+   padding: 10px;
+  
+}
+.cottage{
+    background-color: white;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    border: none;
+    height: 250px;
+}
+.sec{
+    display: flex;
+    gap: 40px;
+    padding-left: 6rem;
+    border: none;
+}
+.client{
+   background-color:rgb(34, 159, 14);
+   width: 350px;
+   border-radius: 10px;
+}
+.and{
+    color: white;
+    padding: 1rem 5rem;
+}
+.part{
+    color: white;
+}
+.seperate{
+display: flex;
+}
+.book{
+    color: red;
+    background-color: green;
+}
+.foot{
+    background-color: rgb(187, 254, 187);
+}
+.col{
+    padding: 2rem 0;
+}
+.dot li{
+   list-style: none;
+}
+.made{
+    display: flex;
+    gap: 20rem;
+
+}
+.right{
+    text-align: center;
+    padding: 0 23rem;
+}
+.follow{
+   padding-right: 0 3rem;
+}
+.new-nav a{
+    font-size: 20px;
+    color: black;
+    font-weight: bold;
+    padding: 0 20px;
+}
+.new-nav a:hover{
+    background-color: rgb(128, 237, 128);
+    color: black;
+    border-radius: 10px;
+}
+.icoon i{
+ font-size: 15px;
+color: white;
+ background-color: rgb(26, 117, 26);
+ border-radius: 60%;
+ padding: 8px;
+}
+.chooses{
+    color: black;
+    font-weight: bold;
+    align-items: center;
+    font-size: 30px;
+    padding: 0 35rem;
+}
+.nature{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    padding: 3rem;
+}
+.discover{
+    color: white;
+    font-size: 1.5rem;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.nearest{
+   background-color:rgb(34, 159, 14);
+   width: 100%;
+   height: 70px;
+   border-radius: 10px;
+   
+}
+.near{
+    padding: 2rem 20rem;
+}
+.locc{
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    padding:12px;
+}
+.anim{
+    border-radius: 20%;
+    width: 80%;
+    background: linear-gradient(
+    -45deg,
+    #a2fe78,
+    #b4fca5,
+    #065c1b,
+    #124302
+  );
+  background-size: 400% 400%;
+  animation: gradientMove 8s ease infinite;
+  z-index: -1;
+}
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.gcave{
+    padding: 20px;
+}
+.radius{
+    font-weight: bolder;
+    padding: 5px;
+}
+.loc{
+    color: rgb(11, 7, 7);
+    font-size: 1rem;
+}
+.time-box{
+    background-color: green;
+    width: 80%;
+    height: 110px;
+    padding: 1rem;
+    border-radius: 5px;
+}
+  .tracker {
+        display: flex;
+        justify-content: space-between;
+        position: relative;
+        max-width: 900px;
+       margin: auto;
+    }
+     /* Progress Line */
+    .tracker::before {
+        content: "";
+        position: absolute;
+        top: 25px;
+        left: 0;
+        width: 100%;
+        height: 4px;
+        background: #dcdcdc;
+        z-index: 0;
+    }
+    .progress {
+        position: absolute;
+        top: 25px;
+        left: 0;
+        height: 4px;
+        width: 100%; /* Adjust progress here */
+        background: #4CAF50;
+        z-index: 1;
+    }
+       .step {
+        position: relative;
+        text-align: center;
+        z-index: 2;
+        width: 45%;
+    }
+     .circle {
+        width: 50px;
+        height: 50px;
+         background: #4CAF50;
+        border-radius: 50%;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        color: #fdfbfb;
+    }
+     .step.completed .circle,
+    .step.active .circle {
+        background: #4CAF50;
+        color: #fff;
+    }
+
+    .label {
+        margin-top: 10px;
+        font-size: 14px;
+        color: #ffffff;
+        font-weight: bold;
+    }
+
+    .step.completed .label,
+    .step.active .label {
+        color: #fffbfb;
+        font-weight: bold;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+        .label {
+            font-size: 12px;
+        }
+        .circle {
+            width: 40px;
+            height: 40px;
+        }
+    }
+    .train{
+        background-color: rgb(255, 253, 249);
+        height: 200px;
+        width: 90%;
+        text-align: center;
+        padding: 5rem;
+        font-size: 30px;
+       text-decoration: none;
+       border: 1px solid black;
+      
+    }
+    .train:hover{
+        background-color: #9ef8b5;
+        cursor: pointer;
+    }
+    .train a{
+        text-decoration: none;
+        color: rgb(15, 7, 7);
+    }
+    .train i{
+        color: rgb(255, 255, 255);
+        background-color: green;
+        border-radius: 50%;
+        padding: 15px;
+    }
+    .bus{
+        background-color: #065c1b;
+        height: 200px;
+        width: 90%;
+        text-align: center;
+        padding: 5rem;
+        font-size: 30px;
+       text-decoration: none;
+       color: white;
+    }
+    .bus i{
+         color: rgb(255, 255, 255);
+        background-color: rgb(201, 137, 10);
+        border-radius: 50%;
+        padding: 15px;
+    }
+    .back-btn{
+        width: 30%;
+        height: 50px;
+        border-radius: 10px;
+        background-color: white;
+        border: 1px solid black;
+        float:center;
+        
+      
+       
+    }
+    .continue-btn{
+        width: 30%;
+        height: 50px;
+        border-radius: 10px;
+       background-color: #4CAF50;
+       border: none;
+       color: white;
+       
+    }
+    .from{
+        padding: 0 10rem;
+        font-size: 20px;
+    }
+    .review{
+        text-align: center;
+    }
+    .transport{
+    padding: 0 10rem;
+    font-size: 1.5rem;
+    }
+    .transport i{
+        font-size: 35px;
+        background-color: green;
+        border-radius: 50%;
+        padding: 10px;
+        color: whitesmoke;
+    }
+    .tri{
+        padding: 0 15rem;
+        font-size: 1.5rem;
+
+    }
+    .tir-mad{
+     display: flex;
+     justify-content: space-around;
+     gap: 30px;
+     color: white;
+   }
+   .route-box{
+    background-color: #29802c;
+    width: 40%;
+    border-radius: 10px;
+    padding: 5px;
+   }
+   .route1-box{
+    background-color: #267629;
+    width: 20%;
+    height: 220px;
+    border-radius: 10px;
+    padding: 5px;
+    text-align: center;
+    line-height: 3rem;
+   }
+   .amjat{
+    color: white;
+   }
+   .confim{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+   }
+   .support{
+    background-color: #a7f4ba;
+    text-align: center;
+    border-radius: 5px;
+    width: 90%;
+    height: 60px;
+    padding: 15px;
+    display: block;
+   }
+   .support1{
+    padding: 0 25rem;
+   }
+   .contact-confi{
+    background-color: #065c1b;
+    text-align: center;
+    color: white;
+    width: 120%;
+    height: 50px;
+   border-radius: 5px;
+   padding: 15px;
+   }
+   .contact-confi a{
+    text-decoration: none;
+    color: white;
+   }
+   .book-confi{
+    padding: 0 40rem;
+
+   }
+
+
+.faq-section h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #44c91c;
+    
+}
+
+.faq {
+    margin-bottom: 15px;
+}
+
+.faq label {
+   
+    font-weight: bold;
+    padding: 15px;
+    cursor: pointer;
+    background: #f4f4f0;
+    border-radius: 5px;
+    width: 50%;
+    font-size: 20px;
+    
+}
+
+.faq p {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 15px;
+    color: white;
+    transition: max-height 0.3s ease;
+    background-color: green;
+    width: 50%;
+}
+
+.faq input {
+    display: none;
+}
+
+.faq input:checked ~ p {
+    max-height: 100px;
+    padding: 15px;
+}
+.contact-row{
+    display: flex;
+    justify-content: center;
+    gap: 1px;
+    background-color: white;
+     box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+     width: 100%;
+
+
+}
+.question{
+    background-color: #065c1b;
+    text-align: center;
+    padding: 5rem 0;
+    font-size: 25px;
+    color: white;
+    width: 90%;
+}
+.assist{
+    font-size: 25px;
+    padding: 0 5rem;
+}
+.send-btn{
+    background-color: #065c1b;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    width: 70px;
+}
+.phone{
+    font-weight: bold;
+}
+.num{
+    font-size: 25px;
+}
